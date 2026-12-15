@@ -75,6 +75,28 @@ constraints:
         by:
           name: Claude Opus 5
           email: noreply@anthropic.com
+  - id: C7
+    name: Type checkers give agents fast, precise, machine-readable feedback
+    impact: |
+      An agent editing code learns of many mistakes only when something checks them. A static type checker reports a whole class of errors immediately — exactly located, in a form the agent can act on, without running anything. In dynamically typed code the same mistakes surface later (runtime, tests, production), farther from the edit and costlier to trace.
+    tags:
+      - ai
+      - code
+      - trust
+    origin:
+      - id: 83abfcc9-a181-468a-92d2-45d3df462bb2
+        date: '2026-12-15T02:14:22.043Z'
+        note: Imported from 2026-12-14-ai-typed-code.yaml
+        by:
+          name: Shaun Mitchell
+          email: shaun@shitchell.com
+    updated_by:
+      - id: 960e6669-3dc6-48ad-9488-c9155bba5361
+        date: '2026-12-15T02:14:39.599Z'
+        rationale: Replace undefined tag 'verification' (W007) with the defined concern tag 'trust', as used by code:CP7 and personal:R1
+        by:
+          name: Shaun Mitchell
+          email: shaun@shitchell.com
 principles:
   - id: P1
     name: Fix the system, capture the missing procedure, never blame
@@ -222,6 +244,37 @@ principles:
         by:
           name: Claude Opus 5
           email: noreply@anthropic.com
+  - id: P9
+    name: Prefer strongly, statically typed languages and strict checking for agent-maintained code
+    statement: |
+      When agents will write or maintain the code, favor strongly and statically typed languages, and the strictest practical type-checking settings, so the checker catches agent mistakes at the point of the edit.
+    tags:
+      - ai
+      - code
+      - trust
+    maps_to:
+      - ai/common:C7
+      - personal:G1
+      - personal:V2
+    related:
+      - code:CP7
+      - code:CP16
+      - personal:P20
+      - personal:R1
+    origin:
+      - id: 0304ba27-d161-43ad-bc4d-89362647aa7f
+        date: '2026-12-15T02:14:22.043Z'
+        note: Imported from 2026-12-14-ai-typed-code.yaml
+        by:
+          name: Shaun Mitchell
+          email: shaun@shitchell.com
+    updated_by:
+      - id: d88259be-b143-4619-956c-16f65d74da14
+        date: '2026-12-15T02:14:40.101Z'
+        rationale: Replace undefined tag 'verification' (W007) with the defined concern tag 'trust', as used by code:CP7 and personal:R1
+        by:
+          name: Shaun Mitchell
+          email: shaun@shitchell.com
 rules:
   - id: R1
     name: Verify a recalled reference against current state before acting
