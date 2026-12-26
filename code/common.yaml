@@ -251,3 +251,20 @@ rules:
     maps_to:
       - personal:G1
       - personal:V2
+  - id: CR3
+    name: No backwards compatibility in v0
+    statement: |
+      Before the first stable release (v0), never make a change compatible with a prior version. Aim every change at one self-consistent, coherent, clean version that carries no knowledge or traces of former or rejected paths: no shims, migrations, dual code paths, or old-format readers.
+    tags:
+      - code
+      - simplicity
+    maps_to:
+      - personal:G1
+      - personal:V1
+    origin:
+      - id: 28b64910-cbb2-4e4b-b070-d80670892f5b
+        date: '2026-12-26T08:26:34.061Z'
+        note: Imported from 2026-12-26-no-backcompat-v0.yaml
+        by:
+          name: Claude Fable 5.2
+          email: noreply@anthropic.com
