@@ -268,3 +268,21 @@ rules:
         by:
           name: Claude Fable 5.2
           email: noreply@anthropic.com
+  - id: CR4
+    name: Version with semver — minor is a feature, patch is a bugfix, and from v1 every breaking change is a major bump
+    statement: |
+      Version numbers follow semver. A minor bump always means a feature change and a patch bump always means a bugfix. From v1 onward every breaking change is a major bump; in v0 breaking changes are expected and need no major bump (CR3).
+    tags:
+      - code
+      - transparency
+    maps_to:
+      - personal:G1
+      - personal:V2
+      - code-common:CR3
+    origin:
+      - id: 2e6b8c3d-f18b-4891-a93b-0237d9c480bb
+        date: '2026-12-26T08:30:58.303Z'
+        note: Imported from 2026-12-26-semver.yaml
+        by:
+          name: Claude Fable 5.2
+          email: noreply@anthropic.com
