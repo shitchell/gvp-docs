@@ -274,7 +274,7 @@ rules:
       Version numbers follow semver. A minor bump always means a feature change and a patch bump always means a bugfix. From v1 onward every breaking change is a major bump; in v0 breaking changes are expected and need no major bump (CR3).
     tags:
       - code
-      - transparency
+      - maintainability
     maps_to:
       - personal:G1
       - personal:V2
@@ -286,3 +286,11 @@ rules:
         by:
           name: Claude Fable 5.2
           email: noreply@anthropic.com
+    updated_by:
+      - id: f9c03b63-8065-440f-aa60-5c4518f8150a
+        date: '2026-12-26T08:31:14.070Z'
+        rationale: skip-review update
+        by:
+          name: Claude Fable 5.2
+          email: noreply@anthropic.com
+        skip_review: true
